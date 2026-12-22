@@ -38,7 +38,7 @@ I am a first-year PhD candidate in the HKUST NLP Group at the Hong Kong Universi
 5. **C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models.** Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, **Junteng Liu**, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, and Junxian He. *NeurIPS 2023*. Co-author.
 6. **Composing Parameter-Efficient Modules with Arithmetic Operations.** Jinghan Zhang, Shiqi Chen, **Junteng Liu**, and Junxian He. *NeurIPS 2023*. Co-author.
 
-More publication details are available on the [Publications](/publications/) page.
+More publication details are available on the [Publications]({{ site.baseurl }}/publications/) page.
 
 ## Contact
 
